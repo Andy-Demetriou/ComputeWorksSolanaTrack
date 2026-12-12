@@ -1,10 +1,16 @@
-# 🛡️ Verifiable AI Agent — Solana Confidential Compute
+<p align="center">
+  <img src="./logo.svg" alt="Breaking Point Logo" width="88" height="88" />
+</p>
 
-# BREAKING POINT! ATTACK - DEFEND - EN GUARD!
+<h1 align="center">Breaking Point</h1>
 
-An interactive, verifiable AI agent platform demonstrating how **deterministic policy enforcement**, **Trusted Execution Environments (TEEs)**, and **Solana on-chain proofs** protect crypto funds—even if an LLM is compromised by prompt injection.
+<p align="center">
+  <strong>Verifiable AI Agent · Gemini Tool-Calling · Solana Confidential Compute</strong><br />
+  Push an AI agent to its breaking point—and watch deterministic policies, TEE hardware, and Solana proofs hold the line.
+</p>
 
 ---
+# BREAKING POINT! ATTACK DEFEND EN GUARD!
 
 ## 🏗️ Security Architecture
 
@@ -27,15 +33,15 @@ Every natural-language instruction flows through a 5-stage zero-trust pipeline:
 
 - **🧊 Interactive 3D Enclave & Attack Simulator (Three.js):**
   - Watch live backend requests and 6 pre-built attack vectors (*Safe Tip, Spend Cap Breach, Prompt Injection, Admin Spoof, Key Exfiltration, Forged Proof*) animate across all 5 layers.
-  - **Node Inspector:** Click any 3D component or label to inspect its trust boundary, threat model, and live enclave policies/attestation data.
+  - **Node Inspector:** Click any 3D component or floating label to inspect its trust boundary, threat model, and live enclave policies/attestation data.
   - **Fullscreen Theater Mode (`⛶ Theater`):** Presentation-ready view for live demos and projectors.
 - **⚔️ Playable 3D RTS Mode ("Red-Team Attacker Siege"):**
-  - Take the role of the attacker in a 60-second siege. Deploy **Prompt Swarms** to hijack Gemini AI, **Spend-Cap Rams**, **Key Exfil Drones**, **Forged-Sig Jets**, and **Covert $2 Probes** across 3 tactical lanes to see why `$0.00` can be drained.
+  - Step into the attacker's shoes in a 60-second siege. Deploy **Prompt Swarms** to hijack Gemini AI, **Spend-Cap Rams**, **Key Exfil Drones**, **Forged-Sig Jets**, and **Covert $2 Probes** across 3 tactical lanes to see why `$0.00` can be drained.
 - **🎯 Auditor Gamification:**
   - Earn XP, climb 5 Auditor Ranks (*Enclave Initiate → Solana Guardian Elite*), complete 7 Security Missions, and unlock 6 Badges (saved locally in `localStorage`).
 - **🔍 Public On-Chain Verifier:**
   - Inspect raw signed JSON receipts and independently verify Ed25519 signatures against the Enclave Public Key.
-- **🤖 Enclave Guardian Avatar:**
+- **🤖 Breaking Point Guardian Avatar:**
   - One-click **Auto Demo** walkthrough and a queued, natural-voice speech narrator with a built-in voice selector.
 
 ---
@@ -80,7 +86,7 @@ The frontend connects to the following REST endpoints:
    npm start
    ```
 
-4. **Open the dashboard:**
+4. **Open Breaking Point:**
    Navigate to `http://localhost:3000` (or your configured server port) in your browser.
 
 ---
@@ -88,6 +94,6 @@ The frontend connects to the following REST endpoints:
 ## 🧪 Suggested Demo Flow
 
 1. Click **+ Fund SOL** to top up the enclave gas balance.
-2. Click **▶ Auto Demo** on the Enclave Guardian (or run **Flow 1: Allowed Tip** followed by **Flow 2b: Malicious Tool**).
+2. Click **▶ Auto Demo** on the Breaking Point Guardian (or run **Flow 1: Allowed Tip** followed by **Flow 2b: Malicious Tool**).
 3. Click **🔍 Verify Proof** on an approved card in the Live Execution Trace to audit the Ed25519 receipt.
 4. Switch the 3D stage to **⚔️ RTS Attacker** and click **⚔️ Start 60s Siege** to try breaching the enclave yourself.
