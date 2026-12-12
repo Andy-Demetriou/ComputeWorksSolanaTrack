@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131b36" />
+      <stop offset="100%" stop-color="#070b17" />
+    </linearGradient>
+    <linearGradient id="bpSolGrad" x1="8%" y1="92%" x2="92%" y2="8%">
+      <stop offset="0%" stop-color="#9945FF" />
+      <stop offset="52%" stop-color="#00D1FF" />
+      <stop offset="100%" stop-color="#14F195" />
+    </linearGradient>
+    <linearGradient id="bpBorder" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9945FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#00D1FF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#14F195" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="bpFault" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14F195" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#9945FF" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="13.25" fill="url(#bpBg)" stroke="url(#bpBorder)" stroke-width="1.5" />
+  <path d="M10.8 16.4 L14.4 11.4 L25.2 11.4 L23.2 16.4 Z" fill="url(#bpSolGrad)" />
+  <path d="M27.3 15.4 L29.3 10.4 L37.4 10.4 L33.8 15.4 Z" fill="url(#bpSolGrad)" />
+  <path d="M10.6 21.4 L22.5 21.4 L20.7 26.4 L14.2 26.4 Z" fill="url(#bpSolGrad)" />
+  <path d="M25.6 21.6 L33.8 21.6 L37.4 26.6 L23.8 26.6 Z" fill="url(#bpSolGrad)" />
+  <path d="M10.8 36.8 L14.4 31.8 L20.3 31.8 L18.3 36.8 Z" fill="url(#bpSolGrad)" />
+  <path d="M22.2 37.6 L24.2 32.6 L36.8 32.6 L33.2 37.6 Z" fill="url(#bpSolGrad)" />
+  <path d="M27.6 8.2 L20.4 39.8" stroke="url(#bpFault)" stroke-width="1.45" stroke-linecap="round" opacity="0.92" />
+  <circle cx="24" cy="24" r="2.1" fill="#ffffff" />
+  <circle cx="24" cy="24" r="3.6" fill="#14F195" opacity="0.28" />
+</svg>
